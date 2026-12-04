@@ -1,0 +1,5 @@
+Maximum: 16
+Minimum: 2
+Mean: 9.00
+Elements at odd indices: [ 4  8 12 16]
+Array after adding 5: [ 7  9 11 13 15 17 19 21]
